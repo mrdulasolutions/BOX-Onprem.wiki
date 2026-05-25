@@ -1,0 +1,1 @@
+**box-memory-onprem** · MIT · [Repo](https://github.com/mrdulasolutions/BOX-Onprem) · [Latest release](https://github.com/mrdulasolutions/BOX-Onprem/releases/latest) · [Cloud variant](https://github.com/mrdulasolutions/BOX) · [Cloud wiki](https://github.com/mrdulasolutions/BOX/wiki)
